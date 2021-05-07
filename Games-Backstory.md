@@ -1,0 +1,1 @@
+You awake in a place of fog, blood drenched. A silent monster approaches you, you are weak from the lack of blood in your system and the only way you feel stronger is by collecting blood packs (blood balls).
